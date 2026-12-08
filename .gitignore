@@ -1,0 +1,8 @@
+# Track only sources, docs and git config
+*
+!*/
+!*.c
+!*.cpp
+!*.md
+!.gitignore
+!.gitattributes
